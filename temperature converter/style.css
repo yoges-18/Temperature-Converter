@@ -1,0 +1,22 @@
+body{
+    background-color: rgb(226, 224, 220);
+    display: flex;
+    justify-content: center;
+}
+input{
+    
+    width: 150px;
+    height: 30px;
+}
+.box{
+    margin-top: 200px;
+    text-align: center;
+    width: 500px;
+    background-color: rgb(243, 241, 238);
+    padding: 30px;
+    border-radius: 10px;
+}
+.ip{
+    display: flex;
+    justify-content: space-around;
+}
